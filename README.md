@@ -1,70 +1,70 @@
-# ✈️ AgênciaSys: Sistema de Gestão de Viagens e Reservas
+# ✈️ AgênciaSys: Travel and Reservation Management System
 
-> Sistema web desenvolvido para a gestão eficiente de pacotes turísticos, reservas de clientes e controle de disponibilidade, resolvendo os problemas de **overbooking** e falhas operacionais em agências de viagens.
-
----
-
-## 💡 Contextualização e Desafio
-
-Uma agência de viagens local enfrentava sérios problemas de gestão devido ao controle totalmente **manual** de pacotes e reservas. Isso resultava em *overbooking* frequente, dificuldade de rastreabilidade e falhas na comunicação.
-
-O projeto **AgênciaTour** foi desenvolvido para resolver esses gargalos, oferecendo uma solução **informatizada** para garantir a **integridade dos dados**, a rastreabilidade das operações e a **redução de erros** em um portfólio de produtos turísticos altamente diversificado.
+> Web application built for efficient management of tour packages, customer reservations, and availability control, solving **overbooking** and operational bottlenecks in travel agencies.
 
 ---
 
-## ✨ Funcionalidades Principais
+## 💡 Context and Challenge
 
-O sistema foi estruturado para suportar o ciclo completo de venda e gestão de viagens:
+A local travel agency faced serious management issues due to completely **manual** control of packages and reservations. This led to frequent *overbooking*, poor traceability, and communication failures.
 
-| Módulo | Descrição | Comandos Chave |
+The **AgênciaTour** project was created to eliminate these bottlenecks by offering a **computerized** solution that ensures **data integrity**, operation traceability, and **error reduction** across a diverse portfolio of travel products.
+
+---
+
+## ✨ Key Features
+
+The system is structured to support the full travel sales and management lifecycle:
+
+| Module | Description | Key Actions |
 | :--- | :--- | :--- |
-| **Cadastro de Pacotes** | Permite registrar informações detalhadas (destino, preço, período, categoria, etc.) com **controle de vagas** (mínima e máxima). | CRUD |
-| **Gestão de Reservas** | Registro de novas reservas e processamento de **cancelamentos**, mantendo o status atualizado do pacote. | Entrar, Cancelar |
-| **Alerta de Vagas** | Emite **alertas** em casos de **disponibilidade insuficiente** ou excesso de reservas (prevenção de *overbooking*). | Validação |
-| **Histórico** | Registra um log completo de todas as operações, garantindo total **rastreabilidade** (quem fez, quando, para qual cliente). | Log de Auditoria |
-| **Segurança/Perfis** | **Autenticação de Usuários** com diferenciação de acesso entre perfis de **Administrador** e **Atendente**. | Login, Logout |
+| **Package Registration** | Register detailed package information (destination, price, dates, category, etc.) with **capacity control** (minimum and maximum). | CRUD |
+| **Reservation Management** | Create new reservations and process **cancellations**, keeping package availability up to date. | Book, Cancel |
+| **Availability Alerts** | Triggers **alerts** when **availability is insufficient** or reservations exceed capacity (*overbooking* prevention). | Validation |
+| **History** | Records a complete log of all operations, ensuring full **traceability** (who did it, when, and for which customer). | Audit Log |
+| **Security / Roles** | **User authentication** with role-based access for **Administrator** and **Attendant** profiles. | Login, Logout |
 
 ---
 
-## 🛠️ Tecnologias Utilizadas
+## 🛠️ Technologies Used
 
-Este projeto é uma aplicação web Full Stack desenvolvida com a seguinte *stack*:
+This project is a Full Stack web application built with the following stack:
 
-* **Backend:** **Python** com o *framework* **Flask**
+* **Backend:** **Python** with the **Flask** framework
 * **Frontend:** **HTML5, CSS3, JavaScript**
-* **Banco de Dados:** **SQLite** (Base de dados relacional simples e leve)
+* **Database:** **SQLite** (lightweight relational database)
 
 ---
 
-## 🚀 Como Executar o Projeto Localmente
+## 🚀 Running Locally
 
-Siga estes passos para configurar e rodar o **AgênciaTour** em sua máquina:
+Follow these steps to set up and run **AgênciaTour** on your machine:
 
-### 1. Pré-requisitos
+### 1. Prerequisites
 
-* Python 3.x instalado.
+* Python 3.x installed.
 
-### 2. Configuração do Ambiente
+### 2. Environment Setup
 
-1.  Clone este repositório:
-    ```bash
-    git clone [https://github.com/seu-usuario/agenciatour.git](https://github.com/seu-usuario/agenciatour.git)
-    cd agenciatour
-    ```
-2.  Crie e ative um ambiente virtual (recomendado):
-    ```bash
-    python -m venv venv
-    source venv/bin/activate  # No Windows use `venv\Scripts\activate`
-    ```
-3.  Instale as dependências Python (Flask):
-    ```bash
-    pip install Flask
-    # (Adicione aqui outras dependências do seu projeto, se houver)
-    ```
+1. Clone this repository:
+   ```bash
+   git clone https://github.com/arthurSchgg/travel-agency-management.git
+   cd travel-agency-management
+   ```
+2. Create and activate a virtual environment (recommended):
+   ```bash
+   python -m venv venv
+   source venv/bin/activate  # On Windows use `venv\Scripts\activate`
+   ```
+3. Install Python dependencies (Flask):
+   ```bash
+   pip install Flask
+   ```
 
-### 3. Rodar o Sistema
+### 3. Run the Application
 
-Inicie a aplicação Flask:
+Start the Flask app:
 
 ```bash
 python app.py
+```
